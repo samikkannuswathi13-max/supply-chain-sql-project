@@ -59,18 +59,7 @@ The database was designed to mirror the reporting workflows a Stock & Supply Cha
 
 ---
 
-## How to Run This Project
 
-**Option 1 — Online (no installation needed):**  
-1. Go to [sqliteonline.com](https://sqliteonline.com)  
-2. Click the SQL editor area  
-3. Copy and paste the full contents of `supply_chain_database.sql`  
-4. Click **Run** — all tables are created, data is loaded and all 10 queries execute  
-
-**Option 2 — Local (DB Browser for SQLite):**  
-1. Download [DB Browser for SQLite](https://sqlitebrowser.org) — free  
-2. Open the app → New Database → save as `supply_chain.db`  
-3. Go to Execute SQL tab → paste the file contents → Run  
 
 ---
 
