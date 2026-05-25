@@ -90,6 +90,4 @@ The database was designed to mirror the reporting workflows a Stock & Supply Cha
 
 ---
 
-## CV Bullet
 
-> *Designed and queried a 7-table relational supply chain SQL database modelling a multi-warehouse FMCG operation — writing 10 business queries to automate low-stock alerts, supplier scorecards, overdue shipment reports and a full SKU availability dashboard, directly replicating the weekly reporting workflows of a Stock & Supply Chain Analyst role*
